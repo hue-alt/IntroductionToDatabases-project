@@ -153,6 +153,7 @@ create table suppliers (
 	street nvarchar(100) not null,
 	postalCode nvarchar(10) not null,
 	city nvarchar(100) not null
+	country nvarchar(100) not null
 );
 
 create table supplyOrders (
