@@ -6,7 +6,7 @@ create table typesOfRooms (
 	description nvarchar(100) not null
 );
 
-create table groupOfProducts (
+create table categories (
 	Id int identity(1,1) primary key,
 	roomTypeId int not null references typesOfRooms(Id),
 	groupName nvarchar(50) not null
