@@ -101,6 +101,13 @@ create table orderItems (
 	orderId int not null references orders(Id),
 	productId int not null references products(Id),
 	quantity int not null,
+	unitPrice decimal(10, 2) not null,
+	unique(orderId, productId)
+);
+	Id int identity(1,1) primary key,
+	orderId int not null references orders(Id),
+	productId int not null references products(Id),
+	quantity int not null,
 	unitPrice decimal(10, 2) not null
 );
 
